@@ -1,4 +1,4 @@
-a=25
-console.log(a)
-console.log("Hello")
-
+var add=(a,b)=>{
+    return a+b;
+}
+console.log(add(4,5));
